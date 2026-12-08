@@ -9,8 +9,8 @@
 
 <div align="center">
 
-I build AI assistants, CRMs, and dev tooling that holds up in production.<br>
-Currently shipping two indie products: <b>hostlist-io</b> (Next.js) and <b>wp-maintain-app</b> (React, TypeScript).
+I'm a software developer who enjoys working on existing codebases, figuring out why something breaks, and fixing it properly.
+I've contributed fixes to projects like Redis, TensorFlow, OpenClaw, ZeroClaw, and Undici. Outside open source, I build full-stack applications and work on my own products.
 
 </div>
 
